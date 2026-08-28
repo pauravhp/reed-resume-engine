@@ -1,4 +1,6 @@
-const BASE = import.meta.env.VITE_API_URL
+import { API_BASE } from "./api-base"
+
+const BASE = API_BASE
 
 function authHeaders(): HeadersInit {
   const token = localStorage.getItem("access_token") ?? ""
